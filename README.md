@@ -13,13 +13,15 @@ I build AI agents, retrieval-augmented generation (RAG) systems, and real-time v
 
 **Open to AI Engineer, Machine Learning Engineer, and Forward Deployed Engineer roles.**
 
-## About Me ☕
+## ☕ About Me 
 
-- **Agents & automation** · I connect agents to APIs through MCP. For routine requests, I use embeddings to select the right tool without an extra LLM call.
-- **Retrieval & evaluation** · I combine hybrid search, reranking, and knowledge graphs to find relevant evidence. I test retrieval and answer quality separately so I can tell where a RAG pipeline breaks down.
-- **Voice & computer vision** · I build voice agents that distinguish a brief pause from the end of a speaking turn and avatars that synchronize lip movements with speech.
-- **Inference & deployment** · I profile latency and memory use to decide what can run on a user’s device and what needs a GPU in the cloud.
-- **Engineering workflow** · I turn user needs into feature specs, give developers and coding agents a shared set of conventions, and automate checks and releases with CI/CD.
+I’m an AI Engineer based in the San Francisco Bay Area, with experience building, deploying, and evaluating AI systems that solve real-world business problems.
+
+I enjoy working at the intersection of engineering and product. I’m skilled in translating ambiguous business problems into scalable AI solutions, from PoC to production.
+
+I have hands-on experience productionizing models across cloud, on-prem infrastructure, and on-device. My engineering interests include inference optimization, scalability, observability, data privacy, and cost-efficient AI infrastructure.
+
+Open to opportunities as an AI Engineer, Machine Learning Engineer, or Forward Deployed Engineer.
 
 ## 🔎 Projects with public code
 
