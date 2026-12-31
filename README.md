@@ -27,35 +27,12 @@ Open to opportunities as an AI Engineer, Machine Learning Engineer, or Forward D
 
 ## 🚀 Featured Projects
 
-### 📚 Medhavi AI Textbook
-
-An AI-powered learning platform that transforms static textbooks into interactive conversations, featuring citation-backed responses, contextual memory, and multimodal understanding.
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/medhavi-ai-textbook)
-[![Demo Video](https://img.shields.io/badge/Demo_Video-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=-t3AvnNCNcI)
-[![Live App](https://img.shields.io/badge/Live_App-00875A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hub.medhavy.com/)
-
-### 🧪 Physics Engine Playground
-
-An interactive evaluation platform for benchmarking AI-powered physics diagram generation frameworks, comparing rendering quality, inference latency, and computational cost.
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/Physics-Engine-Playground)
-[![Demo Video](https://img.shields.io/badge/Demo_Video-CC0000?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Elyfx9rcfeC6IXo3tNFQXNB2wM2CXv3T/view?usp=sharing)
-
-### 🛡️ VigilSafe
-
-A bilingual community safety platform built for ChiEAC, enabling users to report, analyze, and visualize safety concerns through AI-assisted risk assessment and interactive dashboards.
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/vigilsafe)
-[![Live App](https://img.shields.io/badge/Live_App-00875A?style=for-the-badge&logo=vercel&logoColor=white)](https://vigilsafe-gamma.vercel.app/)
-[![Blog](https://img.shields.io/badge/Blog-0A66C2?style=for-the-badge&logo=readme&logoColor=white)](https://lnkd.in/p/gKCFsN7B)
-
-### 🏀 Basketball Analytics AI
-
-An end-to-end RAG application leveraging fine-tuned LLMs for natural language-to-SQL generation, with model deployment across AWS SageMaker and local GPU infrastructure using Ollama.
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone)
-[![Architecture](https://img.shields.io/badge/Architecture-7048E8?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone/blob/main/architecture.png)
+| Project | Description | Links |
+|:--------|:------------|:------|
+| 📚 **Medhavi AI Textbook** | AI-powered learning platform featuring conversational textbooks, citation-backed responses, contextual memory, and multimodal understanding. | [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshaySyal/medhavi-ai-textbook)<br>[![Demo Video](https://img.shields.io/badge/Demo_Video-CC0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=-t3AvnNCNcI)<br>[![Live App](https://img.shields.io/badge/Live_App-00875A?style=flat-square&logo=googlechrome&logoColor=white)](https://hub.medhavy.com/) |
+| 🧪 **Physics Engine Playground** | Interactive evaluation platform for benchmarking AI-powered physics diagram generation frameworks across rendering quality, inference latency, and computational cost. | [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshaySyal/Physics-Engine-Playground)<br>[![Demo Video](https://img.shields.io/badge/Demo_Video-CC0000?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Elyfx9rcfeC6IXo3tNFQXNB2wM2CXv3T/view?usp=sharing) |
+| 🛡️ **VigilSafe** | Bilingual community safety platform built for ChiEAC, enabling users to report, analyze, and visualize safety concerns through interactive dashboards. | [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshaySyal/vigilsafe)<br>[![Live App](https://img.shields.io/badge/Live_App-00875A?style=flat-square&logo=vercel&logoColor=white)](https://vigilsafe-gamma.vercel.app/)<br>[![Blog](https://img.shields.io/badge/Blog-0A66C2?style=flat-square&logo=readme&logoColor=white)](https://lnkd.in/p/gKCFsN7B) |
+| 🏀 **Basketball Analytics AI** | End-to-end RAG application leveraging fine-tuned LLMs for natural language-to-SQL generation, with cloud and local GPU deployment using AWS SageMaker and Ollama. | [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone)<br>[![Architecture](https://img.shields.io/badge/Architecture-7048E8?style=flat-square&logo=diagramsdotnet&logoColor=white)](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone/blob/main/architecture.png) |
 
 ## 🛠️ Tech Stack
 
