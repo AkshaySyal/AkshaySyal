@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Akshay Syal 👋</h1>
+<h1 align="center">Heyy there, I’m Akshay :) </h1>
 
 <p align="center">
   <strong>AI Engineer</strong> &nbsp;·&nbsp; San Francisco Bay Area &nbsp;·&nbsp; MS in Data Science, Northeastern University
@@ -13,7 +13,7 @@ I build AI agents, retrieval-augmented generation (RAG) systems, and real-time v
 
 **Open to AI Engineer, Machine Learning Engineer, and Forward Deployed Engineer roles.**
 
-## 🧠 How I build AI systems
+## About Me ☕
 
 - **Agents & automation** · I connect agents to APIs through MCP. For routine requests, I use embeddings to select the right tool without an extra LLM call.
 - **Retrieval & evaluation** · I combine hybrid search, reranking, and knowledge graphs to find relevant evidence. I test retrieval and answer quality separately so I can tell where a RAG pipeline breaks down.
