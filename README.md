@@ -9,7 +9,9 @@
   <a href="mailto:akshaysyal19@gmail.com"><img src="https://img.shields.io/badge/Email_me-116B63?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Akshay"></a>
 </p>
 
-I build AI agents, retrieval-augmented generation (RAG) systems, and real-time voice applications. One of my favorite engineering questions is **“Where should the model run?”** I’ve deployed speech models in the browser, streamed talking avatars from NVIDIA GPUs, and hosted a [Finetuned LLM on my gaming laptop](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone).
+I build AI agents, retrieval-augmented generation (RAG) systems, and real-time voice applications. One of my favorite engineering questions is **“Where should the model run?”** 
+
+I’ve deployed speech models for on-device inference using WebGPU and WebAssembly, streamed real-time talking avatars from NVIDIA GPUs, and hosted a [Finetuned LLM on my gaming laptop](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone).
 
 **Open to AI Engineer, Machine Learning Engineer, and Forward Deployed Engineer roles.**
 
