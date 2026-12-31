@@ -29,7 +29,7 @@ Open to opportunities as an AI Engineer, Machine Learning Engineer, or Forward D
 
 | Project & links | What to look for |
 | :--- | :--- |
-| 📚 **[Medhavi AI Textbook](https://github.com/AkshaySyal/medhavi-ai-textbook)**<br>[Watch demo](https://www.youtube.com/watch?v=-t3AvnNCNcI) · [Product](https://www.medhavy.com/) · [App (sign-in)](https://hub.medhavy.com/) | Ask about a diagram and trace the answer back to the textbook. I worked on retrieval, conversation memory, and multimodal evaluation. |
+| 📚 **[Medhavi AI Textbook](https://github.com/AkshaySyal/medhavi-ai-textbook)**<br>[Watch demo](https://www.youtube.com/watch?v=-t3AvnNCNcI) · [App (sign-in)](https://hub.medhavy.com/) | Ask about a diagram and trace the answer back to the textbook. I worked on retrieval, conversation memory, and multimodal evaluation. |
 | 🧪 **[Physics Engine Playground](https://github.com/AkshaySyal/Physics-Engine-Playground)**<br>[Watch demo](https://drive.google.com/file/d/1Elyfx9rcfeC6IXo3tNFQXNB2wM2CXv3T/view?usp=sharing) | Compare how Matplotlib, Recharts, and Gemini illustrate the same physics problem. See diagram quality, latency, and cost side by side. |
 | 🛡️ **[VigilSafe](https://github.com/AkshaySyal/vigilsafe)**<br>[ChiEAC post](https://lnkd.in/p/gKCFsN7B) | I built this React and Flask app for ChiEAC so communities can report safety concerns in English or Spanish and spot trends across reports. |
 | 🏀 **[Basketball Q&A](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone)**<br>[View architecture](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone/blob/main/architecture.png) | I fine-tuned a model to turn basketball questions into SQL. I explored hosting it on AWS SageMaker and running it locally with Ollama. |
