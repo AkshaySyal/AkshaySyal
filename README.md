@@ -9,23 +9,17 @@
   <a href="mailto:akshaysyal19@gmail.com"><img src="https://img.shields.io/badge/Email_me-116B63?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Akshay"></a>
 </p>
 
-I build AI agents, retrieval-augmented generation (RAG) systems, and real-time voice applications. One of my favorite engineering questions is **“Where should the model run?”** I’ve deployed speech models in the browser, streamed talking avatars from NVIDIA GPUs, and hosted a [basketball chatbot](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone) on my gaming laptop.
+I build AI agents, retrieval-augmented generation (RAG) systems, and real-time voice applications. One of my favorite engineering questions is **“Where should the model run?”** I’ve deployed speech models in the browser, streamed talking avatars from NVIDIA GPUs, and hosted a [Finetuned LLM on my gaming laptop](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone).
 
 **Open to AI Engineer, Machine Learning Engineer, and Forward Deployed Engineer roles.**
 
-## 🛠️ What I built at SRS Consulting
+## 🧠 How I build AI systems
 
-- **Conversational AI** · I improved answers to questions about complex PDFs by preserving table structure and reading order with Docling. I also built a browser-based voice agent and used TensorRT and WebRTC to stream photorealistic avatars with synchronized speech.
-- **Procurement automation** · I led a distributed team building an SAP-integrated portal. New users could describe a task in plain English. I used embeddings to route common requests directly to MCP tools, skipping an LLM call.
-- **Business analysis** · I rebuilt an agent’s retrieval pipeline with Neo4j and GraphRAG so it could find related documents more consistently when drafting requirements and Jira stories from meeting transcripts.
-- **Workplace safety** · I helped build a computer vision system that flags potential PPE violations in factory footage so safety teams know which clips to review.
-
-<details>
-<summary><strong>How I led development with AI coding agents</strong></summary>
-
-I introduced spec-driven development and documented our architecture and coding standards in `AGENTS.md` and `CLAUDE.md`. That gave the team’s coding agents a common reference for each feature. I paired human reviews with Claude Code, moved routine checks to developers’ machines, and automated deployments with GitHub Actions. We caught mistakes earlier, cut rework, and spent less on CI.
-
-</details>
+- **Agents & automation** · I connect agents to APIs through MCP. For routine requests, I use embeddings to select the right tool without an extra LLM call.
+- **Retrieval & evaluation** · I combine hybrid search, reranking, and knowledge graphs to find relevant evidence. I test retrieval and answer quality separately so I can tell where a RAG pipeline breaks down.
+- **Voice & computer vision** · I build voice agents that distinguish a brief pause from the end of a speaking turn and avatars that synchronize lip movements with speech.
+- **Inference & deployment** · I profile latency and memory use to decide what can run on a user’s device and what needs a GPU in the cloud.
+- **Engineering workflow** · I turn user needs into feature specs, give developers and coding agents a shared set of conventions, and automate checks and releases with CI/CD.
 
 ## 🔎 Projects with public code
 
@@ -36,12 +30,50 @@ I introduced spec-driven development and documented our architecture and coding 
 | 🛡️ **[VigilSafe](https://github.com/AkshaySyal/vigilsafe)**<br>[ChiEAC post](https://lnkd.in/p/gKCFsN7B) | I built this React and Flask app for ChiEAC so communities can report safety concerns in English or Spanish and spot trends across reports. |
 | 🏀 **[Basketball Q&A](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone)**<br>[View architecture](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone/blob/main/architecture.png) | I fine-tuned a model to turn basketball questions into SQL. I explored hosting it on AWS SageMaker and running it locally with Ollama. |
 
-## ⚙️ Tools I use
+## 🛠️ Tech Stack
 
-| AI & machine learning | Apps & APIs | Data & search | Cloud & delivery |
-| :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&amp;perline=4" width="150" alt="Python, PyTorch, TensorFlow, scikit-learn"> | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,fastapi&amp;perline=4" width="150" alt="TypeScript, React, Next.js, FastAPI"> | <img src="https://skillicons.dev/icons?i=postgres,redis,elasticsearch,mongodb&amp;perline=4" width="150" alt="PostgreSQL, Redis, Elasticsearch, MongoDB"> | <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions&amp;perline=4" width="150" alt="AWS, Docker, Kubernetes, GitHub Actions"> |
-| LangGraph · TensorRT | WebRTC · WebGPU | Neo4j · pgvector | Linux · Terraform |
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2864AD?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=20242B)
+![SQL](https://img.shields.io/badge/SQL-305E82?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyYTkgMy41IDAgMSAxIDAgNyA5IDMuNSAwIDEgMSAwLTdNMyA4LjVjNCAzIDE0IDMgMTggMFYxMmMwIDQuNi0xOCA0LjYtMTggMFpNMyAxNWM0IDMgMTQgMyAxOCAwdjNjMCA1LTE4IDUtMTggMFoiLz48L3N2Zz4%3D)
+
+### AI & Machine Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-CC3B22?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-D35400?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-126782?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD45C?style=flat-square&logo=huggingface&logoColor=232323)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C4946?style=flat-square&logo=langgraph&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-476F09?style=flat-square&logo=nvidia&logoColor=white)
+
+### Frameworks & Real-Time APIs
+
+![FastAPI](https://img.shields.io/badge/FastAPI-007E72?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=162633)
+![Next.js](https://img.shields.io/badge/Next.js-16191E?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-32713A?style=flat-square&logo=nodedotjs&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-B83043?style=flat-square&logo=webrtc&logoColor=white)
+![WebGPU](https://img.shields.io/badge/WebGPU-7043A3?style=flat-square&logo=webgpu&logoColor=white)
+
+### Databases & Search
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-31556C?style=flat-square&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-12629A?style=flat-square&logo=neo4j&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-B52227?style=flat-square&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-167043?style=flat-square&logo=mongodb&logoColor=white)
+
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-25364D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik02IDE5YTUgNSAwIDAgMS0xLTkuOSA3IDcgMCAwIDEgMTMuNS45QTQuNSA0LjUgMCAwIDEgMTkgMTlaIi8%2BPC9zdmc%2B)
+![Docker](https://img.shields.io/badge/Docker-1367B7?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-245DCD?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-6241BC?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-185ABD?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-F6C744?style=flat-square&logo=linux&logoColor=222222)
 
 ## 🤝 Let’s connect
 
