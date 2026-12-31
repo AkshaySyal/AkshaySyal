@@ -1,7 +1,7 @@
 <h1 align="center">Heyy there, I’m Akshay :) </h1>
 
 <p align="center">
-   &nbsp;·&nbsp; San Francisco Bay Area &nbsp;·&nbsp; MS in Data Science, Northeastern University
+   &nbsp; San Francisco Bay Area &nbsp;·&nbsp; MS in Data Science, Northeastern University
 </p>
 
 <p align="center">
