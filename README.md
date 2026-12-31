@@ -25,14 +25,37 @@ I have hands-on experience productionizing models across cloud, on-prem infrastr
 
 Open to opportunities as an AI Engineer, Machine Learning Engineer, or Forward Deployed Engineer.
 
-## 🔎 Projects with public code
+## 🚀 Featured Projects
 
-| Project & links | What to look for |
-| :--- | :--- |
-| 📚 **[Medhavi AI Textbook](https://github.com/AkshaySyal/medhavi-ai-textbook)**<br>[Watch demo](https://www.youtube.com/watch?v=-t3AvnNCNcI) · [App (sign-in)](https://hub.medhavy.com/) | Ask about a diagram and trace the answer back to the textbook. I worked on retrieval, conversation memory, and multimodal evaluation. |
-| 🧪 **[Physics Engine Playground](https://github.com/AkshaySyal/Physics-Engine-Playground)**<br>[Watch demo](https://drive.google.com/file/d/1Elyfx9rcfeC6IXo3tNFQXNB2wM2CXv3T/view?usp=sharing) | Compare how Matplotlib, Recharts, and Gemini illustrate the same physics problem. See diagram quality, latency, and cost side by side. |
-| 🛡️ **[VigilSafe](https://github.com/AkshaySyal/vigilsafe)**<br>[ChiEAC post](https://lnkd.in/p/gKCFsN7B) | I built this React and Flask app for ChiEAC so communities can report safety concerns in English or Spanish and spot trends across reports. |
-| 🏀 **[Basketball Q&A](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone)**<br>[View architecture](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone/blob/main/architecture.png) | I fine-tuned a model to turn basketball questions into SQL. I explored hosting it on AWS SageMaker and running it locally with Ollama. |
+### 📚 Medhavi AI Textbook
+
+An AI-powered learning platform that transforms static textbooks into interactive conversations, featuring citation-backed responses, contextual memory, and multimodal understanding.
+
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/medhavi-ai-textbook)
+[![Demo Video](https://img.shields.io/badge/Demo_Video-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=-t3AvnNCNcI)
+[![Live App](https://img.shields.io/badge/Live_App-00875A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hub.medhavy.com/)
+
+### 🧪 Physics Engine Playground
+
+An interactive evaluation platform for benchmarking AI-powered physics diagram generation frameworks, comparing rendering quality, inference latency, and computational cost.
+
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/Physics-Engine-Playground)
+[![Demo Video](https://img.shields.io/badge/Demo_Video-CC0000?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Elyfx9rcfeC6IXo3tNFQXNB2wM2CXv3T/view?usp=sharing)
+
+### 🛡️ VigilSafe
+
+A bilingual community safety platform built for ChiEAC, enabling users to report, analyze, and visualize safety concerns through AI-assisted risk assessment and interactive dashboards.
+
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/vigilsafe)
+[![Live App](https://img.shields.io/badge/Live_App-00875A?style=for-the-badge&logo=vercel&logoColor=white)](https://vigilsafe-gamma.vercel.app/)
+[![Blog](https://img.shields.io/badge/Blog-0A66C2?style=for-the-badge&logo=readme&logoColor=white)](https://lnkd.in/p/gKCFsN7B)
+
+### 🏀 Basketball Analytics AI
+
+An end-to-end RAG application leveraging fine-tuned LLMs for natural language-to-SQL generation, with model deployment across AWS SageMaker and local GPU infrastructure using Ollama.
+
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone)
+[![Architecture](https://img.shields.io/badge/Architecture-7048E8?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://github.com/AkshaySyal/End-to-End-Basketball-QA-RAG-Capstone/blob/main/architecture.png)
 
 ## 🛠️ Tech Stack
 
